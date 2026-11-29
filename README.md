@@ -4,7 +4,7 @@ A fully playable, single-player Monopoly game with intelligent AI opponents. Pla
 
 ## 🎮 Play Now
 
-[Live Demo](#) - *Replace with your Netlify URL after deployment*
+[Live Demo](#) - https://localmonopoly.netlify.app
 
 ## ✨ Features
 
